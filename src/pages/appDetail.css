@@ -1,0 +1,259 @@
+.detail-container{
+  max-width:900px;
+  margin:auto;
+  padding: 10px;
+}
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.detail-card{
+  background:white;
+  padding:10px;
+  border-radius:14px;
+  box-shadow:0 4px 25px rgba(0,0,0,0.08);
+  margin-bottom:30px;
+  text-align:center;
+}
+
+/* TOP SECTION */
+
+.detail-header{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:25px;
+  margin-bottom:20px;
+}
+
+.detail-icon{
+  width:120px;
+  height:120px;
+  border-radius:20px;
+}
+
+/* TITLE */
+
+.detail-header h1{
+  font-size:36px;
+  margin-bottom:5px;
+}
+
+.app-sub{
+  color:#1e40af;
+  font-weight:600;
+  font-size: 20px;
+}
+
+/* =========================
+   STATS ROW
+========================= */
+
+.stats-row{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:30px;
+  margin:14px 0;
+  flex-wrap:wrap;
+}
+
+.stat{
+  text-align:center;
+}
+
+.stat span{
+  display:block;
+  font-size:22px;
+  font-family: 'Inter', sans-serif;
+}
+
+.stat p{
+  font-size:15px;
+  color:#666;
+  margin: 0px;
+  margin-right: 10px;
+}
+
+.divider{
+  width:1px;
+  height:40px;
+  background:#ccc;
+}
+
+/* =========================
+   BONUS BOX
+========================= */
+
+.bonus-box{
+  margin-top:10px;
+  background:#fff3cd;
+  padding:12px;
+  border-radius:8px;
+  font-weight:600;
+  color:#856404;
+}
+
+/* =========================
+   DOWNLOAD BUTTON
+========================= */
+
+.download-main-btn{
+  margin-top:25px;
+  width:100%;
+  padding:16px;
+  background:linear-gradient(90deg,#1e00ff,#0066ff);
+  color:white;
+  border:none;
+  border-radius:40px;
+  font-size:20px;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.download-main-btn:hover{
+  transform:scale(1.02);
+}
+
+/* =========================
+   TELEGRAM BUTTON
+========================= */
+
+.telegram-btn{
+  display:block;
+  margin-top:20px;
+  padding:14px;
+  border:2px solid #2aa7d6;
+  border-radius:40px;
+  text-decoration:none;
+  color:#2aa7d6;
+  font-weight:700;
+}
+
+/* =========================
+   RELATED APPS
+========================= */
+
+.related-title{
+  margin-bottom:15px;
+}
+
+.related-container{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.related-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px;
+  background:#f7f7f7;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.related-left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.related-left img{
+  width:40px;
+  height:40px;
+  border-radius:8px;
+}
+
+.bonus{
+  color:#d50000;
+  font-size:14px;
+}
+
+.withdraw{
+  color:#008000;
+  font-size:14px;
+}
+
+.btn{
+  background:#4b6bff;
+  color:white;
+  border:none;
+  padding:8px 14px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  background:#2e4be3;
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+  margin-top:20px;
+  background:#ddd;
+  border:none;
+  padding:10px 16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+.detail-header{
+  flex-direction:column;
+}
+.detail-card{
+  padding: 10px;
+}
+
+.detail-icon{
+  width:100px;
+  height:100px;
+}
+
+.detail-header h1{
+  font-size:26px;
+}
+
+.stat{
+  /* flex: 0 0 calc(40%); */
+  text-align: center;
+  padding: 0px 3px;
+}
+
+.stats-row{
+  gap:10px;
+  /* margin-right: 10px; */
+
+}
+.stat span{
+  display:block;
+  font-size:18px;
+  font-family: 'Inter', sans-serif;
+}
+.stat p{
+  font-size:14px;
+  color: #000000;
+}
+
+.download-main-btn{
+  font-size:16px;
+}
+
+}
+
+/* NOT FOUND */
+
+.not-found{
+  text-align:center;
+  padding:50px;
+}

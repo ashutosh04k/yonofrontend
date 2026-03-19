@@ -1,0 +1,220 @@
+/* GLOBAL */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* HEADER */
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#1f3550;
+  color:white;
+  padding:2px 20px;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:bold;
+  color:white;
+  text-decoration:none;
+}
+
+nav a{
+  margin-left:15px;
+  text-decoration:none;
+  color:white;
+  font-size:16px;
+}
+
+nav a:hover{
+  color:#00c8ff;
+}
+
+/* hamburger */
+
+.menu-icon{
+  display:none;
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* nav container */
+
+.nav-container{
+  display:flex;
+  align-items:center;
+}
+
+/* BANNER */
+
+.banner{
+  text-align:center;
+  padding:60px 20px;
+  background:#2a5298;
+  color:white;
+}
+
+/* APP LIST */
+
+.app-list{
+  padding:20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.app-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTONS */
+
+.download-btn{
+  background:#007bff;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.big-btn{
+  background:linear-gradient(90deg,#1e3c72,#2a5298);
+  color:white;
+  border:none;
+  padding:15px 25px;
+  border-radius:30px;
+  margin-top:20px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.back-btn{
+  margin-top:20px;
+  padding:10px 15px;
+}
+
+/* TEXT COLORS */
+
+.bonus{
+  color:red;
+}
+
+.withdraw{
+  color:green;
+}
+
+/* PAGE */
+
+.page{
+  padding:40px;
+  text-align:center;
+}
+
+/* CONTAINER */
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:20px;
+}
+
+.title{
+  text-align:center;
+}
+
+/* CARDS */
+
+.card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.detail-card{
+  background:white;
+  padding:20px;
+  text-align:center;
+  border-radius:12px;
+  margin-bottom:30px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.related{
+  margin-top:40px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+  .app-card,
+  .card{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .download-btn,
+  .btn{
+    margin-top:10px;
+    width:100%;
+  }
+
+  /* HEADER MOBILE */
+
+  .menu-icon{
+    display:block;
+  }
+
+  .nav-container{
+    position:absolute;
+    top:60px;
+    left:0;
+    width:100%;
+    background:#1f3550;
+    flex-direction:column;
+    display:none;
+    z-index:1000;
+  }
+
+  .nav-container.active{
+    display:flex;
+  }
+
+  nav{
+    width:100%;
+    text-align:center;
+    padding:10px 0;
+  }
+
+  nav a{
+    display:block;
+    margin:10px 0;
+  }
+
+}
