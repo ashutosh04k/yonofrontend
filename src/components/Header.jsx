@@ -13,7 +13,11 @@ const Header = () => {
     <header className="header">
 
       <Link to="/" className="logo">
+      <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+
         <img src={logo} alt="All Yono Games" style={{ height: "50px", width: "50px" }} />
+        <h1 style={{ fontSize: "14px", margin: 0 }}>Play Yono Games, Rummy Games & Explore Latest Yono Apps</h1>
+      </div>
       </Link>
 
       <nav className="nav-telegram">

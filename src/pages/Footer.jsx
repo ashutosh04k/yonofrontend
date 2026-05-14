@@ -88,7 +88,7 @@ const handleShare = async () => {
 
       {/* Copyright */}
       <div className="copyright">
-        Copyright © 2024 AllYonoGames.com All Rights Reserved
+        Copyright © 2024 AllYonoGames.org All Rights Reserved
       </div>
 
     </div>

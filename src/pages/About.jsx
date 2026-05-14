@@ -6,7 +6,7 @@ import aboutus from "../assets/aboutus.jpg";
 const About = () => {
   return (
     <>
-      <SEO title="About - All Yono Games" description="About our gaming platform." />
+      <SEO title="About All Yono Store - Gaming Platform" description="Learn about All Yono Store - your trusted platform for downloading the best Yono gaming apps with signup bonuses and instant withdrawals." pageUrl="https://allyonogamess.org/about" />
       <Header />
 
       <div className="about-page">

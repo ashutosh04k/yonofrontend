@@ -6,11 +6,12 @@ import mainBanner from "../assets/mainimage.png";
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import Footer from "./Footer";
+import FeatureContent from "./FeatureContent";
 
-import AOS from "aos";
-import "aos/dist/aos.css";
+// import AOS from "aos";
+// import "aos/dist/aos.css";
 import axios from "axios";
-const API = "https://yono-0fu1.onrender.com/api/apps";
+const API = "https://api.allyonogamess.org/api/apps";
 
 
 const Home = () => {
@@ -27,13 +28,13 @@ const Home = () => {
    fetchApps();
   },[]);
 
-  useEffect(() => {
-    AOS.init({
-      duration: 900,
-      easing: "ease-in-out",
-      once: true,
-    });
-  }, []);
+  // useEffect(() => {
+  //   AOS.init({
+  //     duration: 900,
+  //     easing: "ease-in-out",
+  //     once: true,
+  //   });
+  // }, []);
 
   const filteredApps =
     activeTab === "new"
@@ -43,8 +44,9 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="All Yono Store - Best Gaming Apps"
-        description="Download the best Yono gaming apps with signup bonuses and instant withdrawals."
+        title="Yono Games 2026 | Slots & Rummy Games ₹500 Bonus."
+        description="Play Yono Games 2026 with rummy games and slots games. Get ₹500 bonus, smooth gameplay, fast access and enjoy top online earning gaming experience."
+        pageUrl="https://allyonogamess.org"
       />
 
       <Header />
@@ -52,20 +54,21 @@ const Home = () => {
       <div className="home-container">
 
         {/* Banner */}
-        <div className="home-banner" data-aos="zoom-in">
+        <div className="home-banner">
+          <h2 style={{textAlign: 'center'}}>Best Yono Games to Play Online</h2>
           <a href="https://t.me/allyonogamedwnlod"
             target="_blank"
             rel="noreferrer">
             <img src={mainBanner} alt="All Yono Store Banner" />
           </a>
+          <h3 style={{textAlign: 'center'}}>Popular Yono Games List</h3>
         </div>
 
         {/* Tabs */}
-        <div className="tabs" data-aos="fade-up">
+        <div className="tabs">
           <div
             className={`tab ${activeTab === "all" ? "active" : ""}`}
             onClick={() => setActiveTab("all")}
-            // data-aos="fade-right"
           >
             All Apps
           </div>
@@ -82,12 +85,10 @@ const Home = () => {
         {/* App List */}
         <div className="apps-container">
           {filteredApps.length > 0 ? (
-          filteredApps?.map((app, index) => (
+          filteredApps.map((app, index) => (
             <div
               key={index}
               className="app-row"
-              data-aos="fade-up"
-              data-aos-delay={index * 80}
             >
 
               <div className="app-left">
@@ -103,7 +104,7 @@ const Home = () => {
               </div>
 
               <Link to={`/${app.slug}`}>
-                <button className="download-btn" data-aos="zoom-in">
+                <button className="download-btn">
                   Download
                 </button>
               </Link>
@@ -115,7 +116,9 @@ const Home = () => {
         </div>
 
       </div>
-
+      
+      <FeatureContent />
+      
       <Footer />
     </>
   );

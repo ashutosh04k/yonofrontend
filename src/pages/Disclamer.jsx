@@ -6,7 +6,7 @@ import disclaimerBanner from "../assets/disclamer.webp";
 const Disclaimer = () => {
   return (
     <>
-      <SEO title="Disclaimer - All Yono Store" description="Disclaimer All Yono Store." />
+      <SEO title="Disclaimer - All Yono Store" description="Read the complete disclaimer for All Yono Store. Important information about gaming apps, financial risks, age restrictions, and user responsibilities." pageUrl="https://allyonogamess.org/disclaimer" />
       <Header />
 
       <div className="disclaimer-page">
